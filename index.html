@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html>
+<head>
+
+<title>Aimes ❤️ Nadya</title>
+
+<style>
+
+body{
+    margin:0;
+    height:100vh;
+    background:linear-gradient(135deg,#ff758c,#ff7eb3);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    overflow:hidden;
+    font-family:Arial, sans-serif;
+}
+
+
+.card{
+
+    background:white;
+    width:380px;
+    max-width:90%;
+    padding:30px;
+    border-radius:25px;
+    text-align:center;
+    box-shadow:0 0 30px rgba(255,255,255,0.8);
+    z-index:2;
+
+}
+
+
+.heart{
+
+    font-size:70px;
+    animation:beat 1s infinite;
+
+}
+
+
+@keyframes beat{
+
+50%{
+transform:scale(1.2);
+}
+
+}
+
+
+h1{
+
+color:#ff4d6d;
+
+}
+
+
+#typing{
+
+color:#555;
+white-space:pre-line;
+line-height:1.6;
+min-height:150px;
+
+}
+
+
+input{
+
+padding:10px;
+border-radius:20px;
+border:1px solid pink;
+text-align:center;
+
+}
+
+
+button{
+
+background:#ff4d6d;
+color:white;
+border:none;
+padding:12px 25px;
+border-radius:25px;
+cursor:pointer;
+margin:10px;
+
+}
+
+
+button:hover{
+
+transform:scale(1.1);
+
+}
+
+
+#secret{
+
+display:none;
+color:#555;
+line-height:1.7;
+
+}
+
+
+.fall{
+
+position:absolute;
+bottom:-50px;
+font-size:25px;
+animation:fall 6s linear infinite;
+
+}
+
+
+@keyframes fall{
+
+0%{
+transform:translateY(0);
+opacity:1;
+}
+
+100%{
+transform:translateY(-110vh);
+opacity:0;
+}
+
+}
+
+
+</style>
+
+</head>
+
+
+<body>
+
+
+<div class="card">
+
+
+<div class="heart">❤️</div>
+
+
+<h1>Aimes</h1>
+
+
+<div id="typing"></div>
+
+
+<div id="lock">
+
+<p>🔐 Enter the secret word</p>
+
+<input id="password" placeholder="Password">
+
+<br>
+
+<button onclick="unlock()">
+Unlock ❤️
+</button>
+
+</div>
+
+
+<div id="secret">
+
+
+<h3>
+AIMES ❤️ NADYA FOR LIFE
+</h3>
+
+
+<p>
+Hello my babyy ❤️
+</p>
+
+
+<p>
+I made this little surprise just for you,
+because you are someone very special to me.
+</p>
+
+
+<p>
+I know today may not be your best day,
+but I hope this reminds you that you are loved,
+thought about, and appreciated.
+</p>
+
+
+<p>
+Your smile means a lot to me,
+and I can't wait to see it again.
+</p>
+
+
+<p>
+Whenever you hear
+<b>"Say You Won't Let Go" - James Arthur</b>,
+I hope you remember how special you are.
+</p>
+
+
+<p>
+No distance can change what you mean to me.
+
+❤️ Aimes + Nadya ❤️
+
+For life.
+</p>
+
+
+<p>
+Made with love,
+
+<br>
+
+<b>Nadya ❤️</b>
+
+</p>
+
+
+</div>
+
+
+</div>
+
+
+
+<script>
+
+
+let text = `
+
+Loading a special message...
+
+Searching for someone amazing...
+
+❤️ Found: Aimes
+
+Heart scan complete...
+
+Beauty: Infinite
+
+Kindness: 100%
+
+Smile: Needed ❤️
+
+Preparing a surprise...
+
+`;
+
+let i=0;
+
+
+function type(){
+
+if(i < text.length){
+
+document.getElementById("typing").innerHTML += text.charAt(i);
+
+i++;
+
+setTimeout(type,45);
+
+}
+
+}
+
+type();
+
+
+
+function unlock(){
+
+let pass=document.getElementById("password").value;
+
+
+if(pass.toLowerCase()=="my babyy"){
+
+document.getElementById("secret").style.display="block";
+
+document.getElementById("lock").style.display="none";
+
+}
+
+else{
+
+alert("Try again ❤️ Hint: what do I call you?");
+
+}
+
+}
+
+
+
+
+function hearts(){
+
+let h=document.createElement("div");
+
+h.className="fall";
+
+h.innerHTML="❤️";
+
+h.style.left=Math.random()*100+"vw";
+
+h.style.animationDuration=(Math.random()*3+3)+"s";
+
+
+document.body.appendChild(h);
+
+
+setTimeout(()=>{
+
+h.remove();
+
+},6000);
+
+
+}
+
+
+setInterval(hearts,500);
+
+
+</script>
+
+
+</body>
+</html>
